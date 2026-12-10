@@ -7,14 +7,17 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://sayenooo.github.io/"><img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://img.shields.io/badge/Open_to_Opportunities-238636?style=for-the-badge" alt="Open to opportunities" />
+  <a href="https://t.me/sayenooo"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:dearsayaaa@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
-- Based in Kazakhstan · Academic exchange in Seoul, South Korea
-- B.Sc. in Information Systems — Kazakh-British Technical University (KBTU)
-- Exchange student — Sejong University, South Korea
-- Focus: Machine Learning, Deep Learning, Applied AI, and Software Engineering
-- Open to ML Engineer, AI Engineer, Software Engineer, and Python Backend opportunities
+<p align="center"><img src="https://img.shields.io/badge/Open_to_Opportunities-238636?style=flat-square" alt="Open to opportunities" /></p>
+
+- 🌍 Kazakhstan · Academic exchange in Seoul, South Korea
+- 🎓 B.Sc. in Information Systems — Kazakh-British Technical University (KBTU)
+- 🌐 Exchange student — Sejong University, South Korea
+- 💻 Focus: Machine Learning, Applied AI, Deep Learning & Software Engineering
+- 💼 Open to ML, AI, Software Engineering & Python Backend roles
 
 ## Tech Stack
 
