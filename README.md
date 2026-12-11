@@ -13,7 +13,7 @@
 
 Information Systems undergraduate at **KBTU**, with international exchange at **Sejong University, Seoul**. Focused on model development, rigorous evaluation, contextual AI and reliable ML systems. Open to junior ML/AI engineering roles and internships in Kazakhstan.
 
-**[ML/AI Research Laboratory](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs)** — 14 AI-assisted labs, source-linked benchmarks, reproducible protocols and retained negative findings.
+**[ML/AI Research Laboratory](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs)** — 16 AI-assisted labs, source-linked benchmarks, reproducible protocols and retained negative findings.
 
 ## Applied ML research & engineering
 
@@ -26,7 +26,7 @@ Information Systems undergraduate at **KBTU**, with international exchange at **
 | **ML systems** | [End-to-end MLOps](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/mlops) | Container inference and verified A → B → A rollback · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48818171433) |
 | **Transformer architecture** | [Causal decoder from scratch](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/transformer-from-scratch) | **100%** on 2,048 synthetic held-out recall contexts; frequency baseline 12.06% · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48839298029). |
 | **Language modeling** | [Tiny GPT](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/tiny-gpt) | 120,576 parameters; byte perplexity **11.35** vs bigram 12.33 · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48840318809) |
-| **Parameter-efficient tuning** | [SmolLM2 LoRA](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/lora-sentiment) | 460,800 trainable parameters (0.341%); SST-2 subset accuracy 49.61% → 57.03%; still weak · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48841721150) |
+| **Parameter-efficient tuning** | [SmolLM2 LoRA](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/lora-sentiment) | 1.35% trainable parameters; fresh SST-2 subset accuracy 50.39% base → 86.72% LoRA, TF-IDF 64.84% · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48847872585); external IMDb check pending. |
 | **Statistical ML** | [GMM with EM](https://github.com/sayenooo/gmm-with-em-project) | 48 converged starts · [Reproduction](https://github.com/sayenooo/gmm-with-em-project/actions/runs/48834522386) |
 | **Geospatial ML** | [Flight Trajectory Analysis](https://github.com/sayenooo/flight-trajectory-analysis) | 309 trajectories · [Geometry verification](https://github.com/sayenooo/flight-trajectory-analysis/actions/runs/48834584378) |
 
@@ -37,7 +37,7 @@ Information Systems undergraduate at **KBTU**, with international exchange at **
 | [ONNX / INT8](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/inference-optimization) | 74.11% smaller ONNX artifact, 0.14 percentage-point accuracy loss; INT8 did not beat ONNX FP32 latency. |
 | [Distributed training](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/distributed-training) | Two CPU Gloo ranks; max parameter difference 2.38e-7 versus single process; no GPU scaling claim. |
 | [Segmentation and detection](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/vision-localization) | Synthetic scenes: mask IoU 92.13%; strict AP75 only 4.27%. |
-| [ViT / distillation](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/vision-distillation) | ViT 81.58% accuracy, fewer parameters than CNN; distillation did not improve student. |
+| [ViT / distillation](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/vision-distillation) | ViT 81.58% accuracy, fewer parameters than CNN; v1 distillation failed to improve student; three-seed v2 mean gain +0.356 pp, not consistent. |
 
 [All labs, exact protocols and limitations](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs).
 
