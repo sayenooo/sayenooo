@@ -13,7 +13,7 @@
 
 Information Systems undergraduate at **KBTU**, with international exchange at **Sejong University, Seoul**. Focused on model development, rigorous evaluation, contextual AI and reliable ML systems. Open to junior ML/AI engineering roles and internships in Kazakhstan.
 
-**[ML/AI Research Laboratory](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs)** — 18 AI-assisted labs (17 with completed primary experiments), source-linked benchmarks, reproducible protocols and retained negative findings.
+**[ML/AI Research Laboratory](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs)** — 18 AI-assisted labs with completed primary experiments (not all quality gates passed), source-linked benchmarks, reproducible protocols and retained negative findings.
 
 ## Applied ML research & engineering
 
@@ -40,7 +40,7 @@ Information Systems undergraduate at **KBTU**, with international exchange at **
 | [ViT / distillation](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/vision-distillation) | ViT 81.58% accuracy, fewer parameters than CNN; v1 distillation failed to improve student; three-seed v2 mean gain +0.356 pp, not consistent. |
 
 | [Data-centric AI](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/data-centric-ai) | Five paired draws; 20% artificial label errors reduced mean accuracy by 15.07 pp on digits. |
-| [Model serving](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/model-serving) | Bounded FastAPI queue and dynamic ONNX batching; initial HTTP benchmark pending. |
+| [Model serving](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/model-serving) | 2,304 local HTTP requests without errors or prediction mismatches; dynamic batching showed no convincing speedup · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48851908468). Container acceptance pending. |
 
 [All labs, exact protocols and limitations](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs).
 
