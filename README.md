@@ -66,6 +66,19 @@ Exploring a multilingual platform for discovering activities and connecting with
 
 [Repository](https://github.com/sayenooo/linko)
 
+## Applied AI engineering labs
+
+Four AI-assisted independent learning projects, with reproducible code, evaluation receipts and documented limitations.
+
+| Lab | Verified evidence |
+| --- | --- |
+| [Document Assistant](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/document-assistant) | SciFact BM25 nDCG@10 0.6641, 300 queries / 5,183 documents; local Qwen experiments with retained negative results. Dense/hybrid comparison cancelled, no completed scores. |
+| [Recommendation System](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/recommendation-system) | MovieLens 100K; Hybrid RRF Hit@10 93.23% for 192 eligible cold-start users with three seed films; desktop/mobile local acceptance. |
+| [End-to-End MLOps](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/mlops) | Validation gate, Docker/FastAPI, versioned artifacts, real HTTP A→B→A rollback, drift diagnostics and concurrent inference checks. |
+| [Computer Vision](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/computer-vision) | PyTorch CNN 88.64% vs linear 83.59% on 10,000 Fashion-MNIST test images; [local inference demo](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/computer-vision-demo) passed desktop/mobile acceptance. |
+
+These are research and local engineering prototypes, not commercial employment or production validation. See [resume](https://sayenooo.github.io/resume/) and [portfolio](https://sayenooo.github.io/#labs).
+
 ## Technical toolkit
 
 | Area | Technologies & methods |
@@ -74,7 +87,7 @@ Exploring a multilingual platform for discovering activities and connecting with
 | Machine learning | PyTorch, TensorFlow, scikit-learn, classification, regression, clustering, anomaly detection |
 | Data & experimentation | NumPy, pandas, Matplotlib, Jupyter, feature engineering, time-series analysis, baseline evaluation |
 | Backend & data | FastAPI, REST APIs, PostgreSQL, Supabase, JWT, row-level security |
-| Applied systems | MQTT, telemetry replay, model inference, agentic AI, automated testing, CI |
+| Applied systems | MQTT, telemetry replay, model inference, agentic AI, Docker, model registry, rollback, automated testing, CI |
 
 ## Education & achievements
 
