@@ -1,64 +1,51 @@
-<h1 align="center">Zhansaya Kenzhalieva</h1>
-<p align="center"><strong>Junior AI/ML Engineer · Python Software Engineering</strong></p>
-<p align="center">Applied ML · Retrieval & Ranking · Reliable ML Systems</p>
+<img src="assets/profile-banner.svg" alt="Zhansaya Kenzhalieva — Applied AI and engineering portfolio" width="100%">
+
 <p align="center">
-  <a href="https://sayenooo.github.io/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://sayenooo.github.io/resume/">Resume</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:dearsayaaa@gmail.com">Contact</a>
+  <a href="https://sayenooo.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-18324F?style=flat-square"/></a>
+  <a href="https://sayenooo.github.io/resume/"><img alt="Resume" src="https://img.shields.io/badge/Resume-18324F?style=flat-square"/></a>
+  <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white"/></a>
+  <a href="mailto:dearsayaaa@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Contact-18324F?style=flat-square"/></a>
 </p>
 
----
+## About
 
-Information Systems undergraduate at **KBTU**, with academic exchange experience at **Sejong University, Seoul**. Interested in applied AI, reproducible evaluation, backend systems and the transition from ML experiments to usable software.
+Junior AI/ML engineering candidate, studying Information Systems at **KBTU** with academic exchange experience at **Sejong University, Seoul**. My focus is applied ML, retrieval and ranking, and reliable Python systems — from data and evaluation to usable interfaces.
 
-**Open to junior AI/ML, ML engineering and Python backend opportunities in Kazakhstan.**
+Open to junior engineering roles and internships in Kazakhstan.
 
-## Featured projects
+## Selected work
 
-| Project | Focus | Evidence |
+| Project | Engineering focus | Explore |
 | :--- | :--- | :--- |
-| **[HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system)** | EV predictive maintenance · ML research | 5 component domains, 10 research tasks; [live prototype](https://healthcar-telemetry.onrender.com/) · [report](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_FINAL_RESEARCH_REPORT_20261201.md) |
-| **[HealthCar IoT](https://github.com/sayenooo/HealthCar-IOT)** | MQTT · Stream processing · ML inference | Seven-layer architecture, historical telemetry replay and decision support |
-| **[ActivityMap](https://github.com/sayenooo/ActivityMap)** | FastAPI · PostgreSQL · React Native | Team project with authentication, access control and event workflows · [architecture](https://github.com/sayenooo/ActivityMap/blob/feat/night-category-ux/docs/ARCHITECTURE.md) |
-| **[Flight Trajectory Analysis](https://github.com/sayenooo/flight-trajectory-analysis)** | HDBSCAN · Geospatial ML | 309 accepted flights, 1,121,503 position observations |
-| **[GMM with EM](https://github.com/sayenooo/gmm-with-em-project)** | Statistical ML · NumPy | EM implemented without a prebuilt clustering model; 48 reference initializations |
+| **HealthCar** | EV predictive maintenance · time series · 5 domains / 10 studies | [Code](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) · [Live research prototype](https://healthcar-telemetry.onrender.com/) |
+| **HealthCar IoT** | MQTT · inference · seven-layer telemetry architecture | [Code](https://github.com/sayenooo/HealthCar-IOT) · [Architecture](https://github.com/sayenooo/HealthCar-IOT/blob/main/semester/COURSE_ARCHITECTURE.md) |
+| **ActivityMap** | FastAPI · PostgreSQL · React Native · team project | [Code](https://github.com/sayenooo/ActivityMap) |
+| **Flight Trajectory Analysis** | Spherical Hausdorff · HDBSCAN · 309 accepted flights | [Code](https://github.com/sayenooo/flight-trajectory-analysis) |
+| **Gaussian Mixture Models** | NumPy EM · model selection · team project | [Code](https://github.com/sayenooo/gmm-with-em-project) |
 
-## Applied AI engineering labs
+## ML engineering labs
 
-Four AI-assisted learning projects with runnable code, documented evaluation protocols and retained results.
+AI-assisted learning projects with measured results, reproducible protocols and explicit limitations.
 
-| Lab | Technical focus | Verified result |
-| :--- | :--- | :--- |
-| [Document Assistant](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/document-assistant) | BM25, RAG, Ollama, Qwen | SciFact nDCG@10 **0.6641** · 300 queries / 5,183 documents |
-| [Recommendation System](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/recommendation-system) | Item-CF, SVD, hybrid ranking | MovieLens 100K · Hit@10 **93.23%** on 192 eligible cold users with three seed films |
-| [End-to-End MLOps](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/mlops) | Docker, FastAPI, model registry, monitoring | 13 unit tests, container HTTP acceptance, real restart-based model rollback |
-| [Computer Vision](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/computer-vision) | PyTorch CNN, classification, robustness | Fashion-MNIST **88.64%** vs linear **83.59%** on 10,000 test images |
+| Lab | Benchmark evidence |
+| :--- | :--- |
+| [Document Assistant](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/document-assistant) · BM25 / RAG | **0.6641 nDCG@10** on 300 SciFact queries |
+| [Recommendation System](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/recommendation-system) · CF / SVD / RRF | **93.23% Hit@10** for 192 eligible cold-start users with 3 seeds |
+| [MLOps](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/mlops) · Docker / FastAPI / registry | **A → B → A** HTTP model rollback verified |
+| [Computer Vision](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/computer-vision) · PyTorch CNN | **88.64% accuracy** vs 83.59% linear baseline on 10,000 test images |
 
-[Explore the engineering labs and evaluation details →](https://sayenooo.github.io/#labs)
+**[Project evidence & reproduction guide →](PROJECTS.md)** · [Interactive portfolio](https://sayenooo.github.io/#labs)
 
 ## Technical toolkit
 
-**Languages:** Python · SQL · C++ · Java  
-**ML / AI:** PyTorch · scikit-learn · TensorFlow · NumPy · pandas · CNN · time-series forecasting · clustering · retrieval & ranking  
-**Engineering:** FastAPI · PostgreSQL · Supabase · Docker · Git · GitHub Actions · MQTT · automated testing
+`Python` `SQL` `C++` `Java` `PyTorch` `scikit-learn` `TensorFlow` `NumPy` `pandas` `FastAPI` `PostgreSQL` `Docker` `GitHub Actions`
 
-## Education
+**Methods:** Classification, forecasting, anomaly detection, clustering, retrieval, recommender evaluation, model serving and validation.
 
-**Kazakh-British Technical University** — BSc Information Systems, in progress  
-**Sejong University** — Academic exchange, Fall 2026  
-**Queen Codes** — Second place · competitive programming / ICPC practice
+## Education & awards
 
-<details>
-<summary>Other work and research scope</summary>
+- **Kazakh-British Technical University** — BSc Information Systems (in progress)
+- **Sejong University** — International exchange, Fall 2026
+- **Queen Codes** — Second place
 
-- [Linko](https://github.com/sayenooo/linko) — multilingual social discovery concept; partial source foundation, work in progress.
-- HealthCar research is not independent field validation of physical EVs. ActivityMap is a team project with post-update acceptance still open.
-- Document Assistant's dense/hybrid comparison was cancelled; generation experiments retain negative results. Recommendation, MLOps and vision demos passed local acceptance, not production deployment.
-- Project metrics describe the documented evaluation scope, not commercial employment or individual unaided implementation. Contributions and AI-assisted work are described in the repositories.
-
-</details>
-
----
-
-<sub>Research prototypes · Reproducible experiments · Evidence before claims</sub>
+<sub>Academic research and AI-assisted learning prototypes, not commercial employment. Metrics are specific to each experiment; see the evidence guide for limitations and contributions.</sub>
