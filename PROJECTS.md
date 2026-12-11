@@ -57,7 +57,7 @@ Follow each lab README for local commands, dependencies and dataset terms. Model
 | [Segmentation and detection](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/vision-localization) | Synthetic scenes: mask IoU 92.13%; strict AP75 only 4.27%. |
 | [ViT / distillation](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/vision-distillation) | ViT 81.58% accuracy, fewer parameters than CNN; v1 distillation failed to improve student; three-seed v2 mean gain +0.356 pp, not consistent. |
 | [Data-centric AI](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/data-centric-ai) | Five paired draws; 20% artificial label errors reduced mean accuracy by 15.07 pp on digits. |
-| [End-to-end ML systems case study](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md) | Two local 2,304-request benchmarks; Docker, Prometheus/Grafana, staged kind rollout/undo and separate ASGI release gates verified. Batching benefit varies; HPA acceptance pending. |
+| [End-to-end ML systems case study](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md) | Two local 2,304-request benchmarks; Docker, Prometheus/Grafana, staged kind rollout/undo and separate ASGI release gates verified. Batching benefit varies; [Local HPA acceptance](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48858281142): 1→3→1 ready replicas, 93,141 successful synthetic requests, no client-reported errors. |
 
 [All labs, exact protocols and limitations](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs).
 
