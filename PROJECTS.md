@@ -54,6 +54,8 @@ Follow each lab README for local commands, dependencies and dataset terms. Model
 
 ## ML systems and architecture studies
 
+[Cloud inference deployment evidence](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/RENDER_DEPLOYMENT.md) · [Live health](https://sayenooo-ml-inference-7i58.onrender.com/health) · [Public HTTPS CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48871544770): free-tier Render deployment, six public checks passed. Authenticated cloud inference and durable monitoring remain pending; prior local Kubernetes and Prometheus tests are separate.
+
 | Area | Research evidence |
 | --- | --- |
 | [ONNX / INT8](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/inference-optimization) | 74.11% smaller ONNX artifact, 0.14 percentage-point accuracy loss; INT8 did not beat ONNX FP32 latency. |
