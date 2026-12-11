@@ -25,7 +25,7 @@ Start with the [profile](README.md) or [online resume](https://sayenooo.github.i
 
 ## Applied ML labs
 
-[Standalone LLM project export candidates](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/STANDALONE_PROJECTS.md) — [offline packaging CI passed](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48867079633); [download source bundles](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48867079633/artifacts/16566530444). Separate repositories and fresh ML benchmark acceptance remain pending.
+[Standalone LLM project export candidates](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/STANDALONE_PROJECTS.md) — [offline packaging CI passed](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48867079633); [download source bundles](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48867079633/artifacts/16566530444). [Extracted LoRA runtime acceptance passed](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48867325043). Separate repositories and fresh ML benchmark acceptance remain pending.
 
 
 | Lab | Run and evidence | Limitations |
