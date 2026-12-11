@@ -116,7 +116,7 @@ Transformers · LoRA · RAG · CNNs · ViT · Recommender systems · Quantizatio
 
 <sub>Snapshot: December 12, 2026. Primary language counts per public repository, not code volume.</sub>
 
-[Contribution activity](https://github.com/sayenooo?tab=overview) · [Interview notes](INTERVIEW_PREP.md) · [Repository maintenance](MAINTENANCE.md)
+[Contribution activity](https://github.com/sayenooo?tab=overview) · [Contribution & attribution guide](CONTRIBUTIONS.md) · [Interview notes](INTERVIEW_PREP.md) · [Repository maintenance](MAINTENANCE.md)
 
 ---
 
