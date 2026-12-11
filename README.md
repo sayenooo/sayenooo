@@ -40,7 +40,7 @@ Information Systems undergraduate at **KBTU**, with international exchange at **
 | [ViT / distillation](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/vision-distillation) | ViT 81.58% accuracy, fewer parameters than CNN; v1 distillation failed to improve student; three-seed v2 mean gain +0.356 pp, not consistent. |
 
 | [Data-centric AI](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/data-centric-ai) | Five paired draws; 20% artificial label errors reduced mean accuracy by 15.07 pp on digits. |
-| [Model serving](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/model-serving) | 2,304 local HTTP requests without errors or prediction mismatches; dynamic batching showed no convincing speedup · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48851908468). Container acceptance pending. |
+| [End-to-end ML systems case study](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md) | Two local 2,304-request benchmarks; Docker, Prometheus/Grafana, staged kind rollout/undo and separate ASGI release gates verified. Batching benefit varies; HPA acceptance pending. |
 
 [All labs, exact protocols and limitations](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs).
 
