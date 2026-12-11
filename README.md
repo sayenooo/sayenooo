@@ -70,15 +70,15 @@ Selected academic, team and AI-assisted engineering projects.
 
 | Name | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
-| **⚡ HealthCar** | EV predictive maintenance research: 5 domains, 10 studies. Thermal MAE 34.1% below persistence; independent physical-EV validation remains open. | Python, ML, FastAPI | [Repo](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) |
-| **🧠 SmolLM2 / LoRA** | Parameter-efficient adaptation: 86.72% SST-2 and 79.30% on a separate IMDb subset with frozen adapter. | PyTorch, PEFT, Transformers | [Repo](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/lora-sentiment) |
-| **🔎 Advanced RAG** | SciFact retrieval: hybrid nDCG@10 0.6837 vs BM25 0.6641; reranking did not improve hybrid. | BM25, MiniLM, RRF | [Repo](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/advanced-rag) |
-| **⚙️ ML Systems** | ONNX serving, monitoring, staged rollback and local HPA 1→3→1; no production SLA. | FastAPI, ONNX, Docker, Kubernetes, Prometheus, Grafana | [Repo](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md) |
+| **⚡ HealthCar** | EV predictive maintenance research: 5 domains, 10 studies. 120 s thermal MAE 34.1% below persistence; independent physical-EV validation remains open. | Python, ML, FastAPI | [Repo](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) |
+| **🧠 SmolLM2 / LoRA** | Parameter-efficient adaptation: 86.72% on a 256-example SST-2 subset; 79.30% on 256 separate IMDb reviews with the frozen adapter. | PyTorch, PEFT, Transformers | [Code](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/lora-sentiment) |
+| **🔎 Advanced RAG** | SciFact retrieval: hybrid nDCG@10 0.6837 vs BM25 0.6641; reranking did not improve hybrid. | BM25, MiniLM, RRF | [Code](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/advanced-rag) |
+| **⚙️ ML Systems** | ONNX serving, monitoring, staged rollback and local HPA 1→3→1; no production SLA. | FastAPI, ONNX, Docker, Kubernetes, Prometheus, Grafana | [Case study](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md) |
 | **🔌 HealthCar IoT** | Seven-layer EV telemetry replay, MQTT and rule-based agent orchestration. | Python, MQTT, SQLite | [Repo](https://github.com/sayenooo/HealthCar-IOT) |
 | **✈️ Flight Trajectory Analysis** | Academic geospatial clustering of 309 accepted flight trajectories. | Python, HDBSCAN, NumPy | [Repo](https://github.com/sayenooo/flight-trajectory-analysis) |
 | **📊 GMM with EM** | Gaussian mixture modeling from scratch and reproducible model selection. | Python, NumPy, Matplotlib | [Repo](https://github.com/sayenooo/gmm-with-em-project) |
 | **📍 ActivityMap** | Team project for activity discovery, participation and messaging. | React Native, TypeScript, FastAPI, PostgreSQL | [Repo](https://github.com/sayenooo/ActivityMap) |
-| **🧪 Research Laboratory** | 18 AI-assisted ML labs with completed primary experiments and retained negative findings. | LLMs, CV, MLOps, ML evaluation | [Repo](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs) |
+| **🧪 Research Laboratory** | 18 AI-assisted ML labs with completed primary experiments and retained negative findings. | LLMs, CV, MLOps, ML evaluation | [Labs](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs) |
 
 [Project evidence & limitations](PROJECTS.md) · [Technical demos](DEMOS.md) · [Interview study guide](INTERVIEW_PREP.md)
 
@@ -87,7 +87,11 @@ Selected academic, team and AI-assisted engineering projects.
 ## 📊 GitHub Stats
 
 <details>
-<summary>Research & profile overview</summary>
+<summary>My GitHub profile stats</summary>
+
+<img src="assets/github-overview.svg" alt="Public portfolio snapshot: 9 public repositories, 18 research labs, 4 featured projects" width="720"/>
+
+<sub>Snapshot: December 12, 2026. Language counts use the primary language reported by GitHub for each public repository, not proficiency or total source-code bytes.</sub>
 
 | Metric | Evidence |
 | :--- | :--- |
