@@ -9,34 +9,30 @@
 
 <h1 align="center">Zhansaya Kenzhalieva</h1>
 
-## About
+## AI / Machine Learning Engineering
 
-Junior AI/ML engineering candidate, studying Information Systems at **KBTU** with academic exchange experience at **Sejong University, Seoul**. My focus is applied ML, retrieval and ranking, and reliable Python systems — from data and evaluation to usable interfaces.
+Information Systems undergraduate at **KBTU**, with international exchange at **Sejong University, Seoul**. Focused on model development, rigorous evaluation, contextual AI and reliable ML systems. Open to junior ML/AI engineering roles and internships in Kazakhstan.
 
-Open to junior engineering roles and internships in Kazakhstan.
+## Applied ML research & engineering
 
-## Selected work
-
-| Project | Engineering focus | Explore |
+| Area | Project | Evidence |
 | :--- | :--- | :--- |
-| **HealthCar** | EV predictive maintenance · time series · 5 domains / 10 studies | [Code](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) · [Live research prototype](https://healthcar-telemetry.onrender.com/) |
-| **HealthCar IoT** | MQTT · inference · seven-layer telemetry architecture | [Code](https://github.com/sayenooo/HealthCar-IOT) · [Architecture](https://github.com/sayenooo/HealthCar-IOT/blob/main/semester/COURSE_ARCHITECTURE.md) |
-| **ActivityMap** | FastAPI · PostgreSQL · React Native · team project | [Code](https://github.com/sayenooo/ActivityMap) |
-| **Flight Trajectory Analysis** | Spherical Hausdorff · HDBSCAN · 309 accepted flights | [Code](https://github.com/sayenooo/flight-trajectory-analysis) |
-| **Gaussian Mixture Models** | NumPy EM · model selection · team project | [Code](https://github.com/sayenooo/gmm-with-em-project) |
+| **Predictive maintenance** | [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | Five component domains, ten studies · [Research report](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_FINAL_RESEARCH_REPORT_20261201.md) · [Prototype](https://healthcar-telemetry.onrender.com/) |
+| **Retrieval / RAG** | [Document Assistant](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/document-assistant) | SciFact BM25 nDCG@10 **0.6641**, 300 queries · [Evaluation](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48807368453) |
+| **Recommendation** | [MovieLens ranking](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/recommendation-system) | **93.23% Hit@10** on 192 eligible cold-start users with three seeds · [Benchmark](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48816040975) |
+| **Deep learning / CV** | [PyTorch CNN](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/computer-vision) | **88.64%** vs 83.59% linear accuracy · [Robustness](DEMOS.md) |
+| **ML systems** | [End-to-end MLOps](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/mlops) | Container inference and verified A → B → A rollback · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48818171433) |
+| **Transformer architecture** | [Causal decoder from scratch](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/transformer-from-scratch) | Explicit masked QKV attention; synthetic contextual recall protocol. First benchmark pending. |
+| **Statistical ML** | [GMM with EM](https://github.com/sayenooo/gmm-with-em-project) | 48 converged starts · [Reproduction](https://github.com/sayenooo/gmm-with-em-project/actions/runs/48834522386) |
+| **Geospatial ML** | [Flight Trajectory Analysis](https://github.com/sayenooo/flight-trajectory-analysis) | 309 trajectories · [Geometry verification](https://github.com/sayenooo/flight-trajectory-analysis/actions/runs/48834584378) |
 
-## ML engineering labs
+## AI systems & software engineering
 
-AI-assisted learning projects with measured results, reproducible protocols and explicit limitations.
+- [HealthCar IoT](https://github.com/sayenooo/HealthCar-IOT) — seven-layer architecture, historical telemetry replay, MQTT, ML inference and deterministic advisory policies.
+- [ActivityMap](https://github.com/sayenooo/ActivityMap) — team software engineering project, mobile client, backend API, database rules; [main recovery CI](https://github.com/sayenooo/ActivityMap/actions/runs/48838090543).
+- [Chess](https://github.com/sayenooo/chess) — additional full-stack academic project.
 
-| Lab | Benchmark evidence |
-| :--- | :--- |
-| [Document Assistant](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/document-assistant) · BM25 / RAG | **0.6641 nDCG@10** on 300 SciFact queries |
-| [Recommendation System](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/recommendation-system) · CF / SVD / RRF | **93.23% Hit@10** for 192 eligible cold-start users with 3 seeds |
-| [MLOps](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/mlops) · Docker / FastAPI / registry | **A → B → A** HTTP model rollback verified |
-| [Computer Vision](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/computer-vision) · PyTorch CNN | **88.64% accuracy** vs 83.59% linear baseline on 10,000 test images |
-
-**[Project evidence & reproduction guide →](PROJECTS.md)** · **[Technical demos & visual evidence →](DEMOS.md)** · [Interactive portfolio](https://sayenooo.github.io/#labs)
+[Project evidence & reproduction](PROJECTS.md) · [Technical demos](DEMOS.md) · [Interactive portfolio](https://sayenooo.github.io/#labs)
 
 ## Technical toolkit
 
