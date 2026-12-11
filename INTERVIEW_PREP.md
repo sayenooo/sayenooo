@@ -57,7 +57,7 @@ Practice guide for the four selected portfolio projects. These are study notes a
 
 [Case study](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md) · [Serving source](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/model-serving)
 
-**60-second explanation to practice:** Export a frozen Fashion-MNIST MLP to ONNX FP32 and dynamic INT8, gate quality and artifact size, and exercise bounded inference with FastAPI. Two local HTTP runs each complete 2,304 measured requests; batching effects differ between runs. Separate Docker, monitoring, Kubernetes rollout and ASGI release tests verify scoped behavior. No production deployment or integrated distributed canary is claimed.
+**60-second explanation to practice:** Export a frozen Fashion-MNIST MLP to ONNX FP32 and dynamic INT8, gate quality and artifact size, and exercise bounded inference with FastAPI. Two local HTTP runs each complete 2,304 measured requests; batching effects differ between runs. Separate Docker, monitoring, Kubernetes rollout and ASGI release tests verify scoped behavior. A separate free-tier Render demonstration passed six public HTTPS checks; local real-model HTTP tests matched 32/32 synthetic predictions. Authenticated cloud parity and durable monitoring remain pending. No production SLA or integrated distributed canary is claimed.
 
 | Interview question | Answer outline |
 | --- | --- |
