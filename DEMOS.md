@@ -14,6 +14,8 @@ This gallery distinguishes a usable application, recorded presentation media, re
 | MLOps | [Local API and Docker setup](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/mlops) | Verified model lifecycle and container acceptance. |
 | Computer Vision | [Local inference instructions](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/computer-vision-demo) | Verified desktop/mobile inference with Fashion-MNIST weights. |
 
+| ML Inference API | [Public health](https://sayenooo-ml-inference-7i58.onrender.com/health) · [Deployment evidence](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/RENDER_DEPLOYMENT.md) | Verified Render deployment and six public HTTPS checks; predictions require authorization. |
+
 Live endpoints are links, not a new availability check.
 
 ## Browser acceptance and recorded UI evidence
