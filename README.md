@@ -106,7 +106,7 @@ Transformers · LoRA · RAG · CNNs · ViT · Recommender systems · Quantizatio
 </tr>
 </table>
 
-[Technical demos & original figures](DEMOS.md) · [HealthCar web prototype](https://healthcar-telemetry.onrender.com/) · [Project evidence & limitations](PROJECTS.md)
+[**Live HealthCar prototype**](https://healthcar-telemetry.onrender.com/) · [**Browser demo evidence**](DEMOS.md#browser-acceptance-and-recorded-ui-evidence) · [**All technical demos**](DEMOS.md) · [**Project evidence**](PROJECTS.md)
 
 ## 📊 GitHub & Research Overview
 
