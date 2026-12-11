@@ -1,71 +1,94 @@
-<h1 align="center">Hi, I'm Zhansaya Kenzhalieva 👋</h1>
+# Zhansaya Kenzhalieva
 
-<p align="center">
-  <a href="https://github.com/sayenooo"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Machine+Learning+%26+Software+Engineering;Applied+AI+%7C+Backend+Development;Building+intelligent+systems" alt="Machine Learning and Software Engineering" /></a>
+**AI/ML & Software Engineering · Applied AI · Python Backend**
+
+Building data-driven systems, from research and model evaluation to APIs and interactive applications.
+
+Kazakhstan · Academic exchange at Sejong University, South Korea  
+BSc Information Systems · Kazakh-British Technical University (KBTU)
+
+<p>
+<a href="https://sayenooo.github.io/"><img src="https://img.shields.io/badge/Portfolio-172554?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:dearsayaaa@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://t.me/dearsayaaaaa"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://sayenooo.github.io/"><img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://t.me/dearsayaaaaa"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:dearsayaaa@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
+**Open to junior AI/ML, Python backend and software engineering opportunities.**
 
-<p align="center"><img src="https://img.shields.io/badge/Open_to_Opportunities-238636?style=flat-square" alt="Open to opportunities" /></p>
+## Selected engineering work
 
-- 🌍 Kazakhstan · Academic exchange in Seoul, South Korea
-- 🎓 B.Sc. in Information Systems — Kazakh-British Technical University (KBTU)
-- 🌐 Exchange student — Sejong University, South Korea
-- 💻 Focus: Machine Learning, Applied AI, Deep Learning & Software Engineering
-- 💼 Open to ML, AI, Software Engineering & Python Backend roles
+### 01 · HealthCar — EV predictive maintenance
+*Applied machine learning · Independent academic research project*
 
-## Tech Stack
+A source-separated research prototype for health monitoring and predictive maintenance across battery, motor, inverter, thermal and charging systems. Covers ten research tasks, model evaluation, baseline comparisons, reproducible experiments and a public web application.
 
-**Programming & Tools**
+| Research scope | Reproducibility | Web release candidate |
+| --- | --- | --- |
+| 5 component domains · 10 A/B tasks | 92.58 s exact-checkout archive replay | 13/13 public route checks |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+Replay and route checks are separate documented verification runs. This is a research prototype, not an independently field-validated vehicle diagnostic product.
 
-**Machine Learning & Data Science**
+[Source code](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) · [Live application](https://healthcar-telemetry.onrender.com/) · [Research report](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_FINAL_RESEARCH_REPORT_20261201.md)
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+### 02 · HealthCar IoT — Agentic AI & telemetry
+*IoT · ML inference · Intelligent decision support*
 
-**Backend, Databases & IoT**
+Seven-layer architecture connecting virtual sensors, MQTT ingestion, stream processing, model inference, agentic AI, storage and a unified dashboard. Includes historical-data replay, evidence-based maintenance advisories and a human-review workflow.
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-24292F?style=for-the-badge)
+[Source code & setup](https://github.com/sayenooo/HealthCar-IOT)
 
-## About Me
+### 03 · ActivityMap — Location-based social platform
+*Team software engineering project · Mobile & backend*
 
-I'm an Information Systems student focused on machine learning and software engineering. I study at KBTU and am currently completing an academic exchange at Sejong University in South Korea.
+Campus activity discovery, event participation, group messaging, organizer workflows and attendance management. The system combines React Native/Expo, FastAPI, PostgreSQL, Supabase authentication and row-level security.
 
-I enjoy turning real-world problems into practical, data-driven software. My projects span predictive maintenance, time-series analysis, anomaly detection, IoT, agentic AI, backend development, and geospatial applications. I am especially interested in building intelligent systems that connect machine learning models with reliable, usable software.
+[Source code](https://github.com/sayenooo/ActivityMap) · [Architecture](https://github.com/sayenooo/ActivityMap/blob/feat/night-category-ux/docs/ARCHITECTURE.md)
 
-I also enjoy competitive programming, algorithms, and data structures, and earned second place in Queen Codes.
+### 04 · Flight trajectory clustering
+*Team aerospace AI project · Unsupervised learning*
 
-## Featured Projects
+Analysis of real LHR–FRA trajectories using spherical Hausdorff distance and HDBSCAN. The source dataset contains 1,242,998 position observations across 348 flights; 309 flights were accepted for clustering. The project documents data-quality exclusions, parameter comparisons and outlier review.
 
-| Project | Description | Focus |
-| :--- | :--- | :--- |
-| [HealthCar — EV Predictive Maintenance](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | Electric vehicle health monitoring and predictive maintenance research across key EV components. | ML · Time series · Anomaly detection |
-| [HealthCar IoT](https://github.com/sayenooo/HealthCar-IOT) | IoT and agentic AI prototype integrating virtual sensors, streaming data, model inference, and a monitoring dashboard. | MQTT · Applied AI · IoT |
-| [ActivityMap](https://github.com/sayenooo/ActivityMap) | Map-based activity discovery and coordination platform with event participation, group chat, and backend business rules. | FastAPI · PostgreSQL · Software engineering |
-| [Linko](https://github.com/sayenooo/linko) | Social discovery application for finding friends and joining local activities; currently in development. | Product development · Social applications |
-| [Flight Trajectory Analysis](https://github.com/sayenooo/flight-trajectory-analysis) | Analysis and clustering of aircraft trajectories using geospatial distance metrics and unsupervised learning. | Aerospace AI · HDBSCAN · Geospatial ML |
-| [Gaussian Mixture Models with EM](https://github.com/sayenooo/gmm-with-em-project) | Implementation and exploration of Gaussian mixture models using the expectation-maximization algorithm. | Unsupervised ML · Statistics |
+[Source code & results](https://github.com/sayenooo/flight-trajectory-analysis)
 
-## Current Focus
+### 05 · Gaussian mixture models with EM
+*Team applied ML project · Statistical learning*
 
-- Developing applied AI and end-to-end machine learning systems
-- Strengthening ML model evaluation, backend architecture, and software reliability
-- Building Linko and exploring real-world AI applications
-- Seeking engineering opportunities where I can learn, contribute, and solve meaningful problems
+NumPy implementation of expectation-maximization without a prebuilt clustering model. Compared four mixture sizes using AIC and BIC; all 48 initializations converged in the documented reference run.
 
-## GitHub Activity
+[Source code & experiments](https://github.com/sayenooo/gmm-with-em-project)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sayenooo&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayenooo&layout=compact&theme=github_dark&hide_border=true" alt="Most used repository languages" />
-</p>
+### 06 · Linko — Social discovery
+*Independent product development · Work in progress*
+
+Exploring a multilingual platform for discovering activities and connecting with people. The public default branch documents the partial, isolated source foundation; it is not a finished product.
+
+[Repository](https://github.com/sayenooo/linko)
+
+## Technical toolkit
+
+| Area | Technologies & methods |
+| --- | --- |
+| Programming | Python, C++, Java, SQL, Git |
+| Machine learning | PyTorch, TensorFlow, scikit-learn, classification, regression, clustering, anomaly detection |
+| Data & experimentation | NumPy, pandas, Matplotlib, Jupyter, feature engineering, time-series analysis, baseline evaluation |
+| Backend & data | FastAPI, REST APIs, PostgreSQL, Supabase, JWT, row-level security |
+| Applied systems | MQTT, telemetry replay, model inference, agentic AI, automated testing, CI |
+
+## Education & achievements
+
+- **Kazakh-British Technical University** — BSc Information Systems (in progress).
+- **Sejong University, South Korea** — International exchange, Fall 2026.
+- Coursework: Artificial Intelligence, Big Data Analysis & Prediction, Software Engineering, AI in Aerospace, Internet of Things.
+- **Queen Codes — Second place** · Competitive programming and ICPC practice.
+
+## Engineering approach
+
+I am interested in reproducible experiments, clear data provenance, measurable evaluation, reliable software and practical interfaces. I distinguish research results and prototype verification from production and scientific acceptance.
+
+Project repositories document implementation, contributors, experiment evidence, limitations and AI-assisted work where applicable. Reported project metrics describe project-level outcomes, not individual commercial experience.
 
 ---
 
-<p align="center">Always learning. Building with purpose. Open to collaboration.</p>
+[Portfolio](https://sayenooo.github.io/) · [LinkedIn](https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/) · [Contact](mailto:dearsayaaa@gmail.com)
