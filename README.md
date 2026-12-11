@@ -91,16 +91,9 @@ Selected academic, team and AI-assisted engineering projects.
 
 <img src="assets/github-overview.svg" alt="Public portfolio snapshot: 9 public repositories, 18 research labs, 4 featured projects" width="720"/>
 
-<sub>Snapshot: December 12, 2026. Language counts use the primary language reported by GitHub for each public repository, not proficiency or total source-code bytes.</sub>
+<sub>Snapshot: December 12, 2026. Primary languages are counted per public repository, not by code volume or proficiency.</sub>
 
-| Metric | Evidence |
-| :--- | :--- |
-| Research labs | [18 completed primary experiments](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs) |
-| Flagship projects | [4 selected case studies](PROJECTS.md) |
-| Engineering verification | [ML systems case study](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md) |
-| Contribution activity | [GitHub profile](https://github.com/sayenooo?tab=overview) |
-
-[Maintenance & verification](MAINTENANCE.md)
+[Contribution activity](https://github.com/sayenooo?tab=overview) · [Maintenance & verification](MAINTENANCE.md)
 
 </details>
 

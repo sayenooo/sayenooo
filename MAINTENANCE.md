@@ -32,3 +32,8 @@ Use [PROJECTS.md](PROJECTS.md) and [DEMOS.md](DEMOS.md) as the portfolio entry p
 - [ActivityMap recovery](https://github.com/sayenooo/ActivityMap/blob/main/docs/MAIN_DB_SOURCE_RECOVERY_20261212.md) restored the damaged fresh schema, test fixture and missing review-only SQL. [Run 48838090543](https://github.com/sayenooo/ActivityMap/actions/runs/48838090543) at `f5062e8` passed all three jobs: mobile 4682 passed, zero failed, one Windows-only skip; database 17/17; API passed. This supersedes the earlier failed main CI observation, not the separate v341 demo acceptance or live database status.
 - Retrieved ten target files from the referenced repositories, including the four portfolio routes and six documentation targets. The web retrieval tool could not access the four live portfolio routes or HealthCar endpoint; availability remains unverified, not proven offline.
 - [Repository settings handoff](SETTINGS.md): verified metadata gaps and copy-ready proposed descriptions/topics. No account-level settings were changed.
+
+## Compact profile redesign
+
+- [CI 48861366514](https://github.com/sayenooo/sayenooo/actions/runs/48861366514) at `e316190`: five Markdown files, 17 local links and three SVGs passed. New README uses compact greeting, technology badges, a nine-row project table and collapsible statistics. Public repository inventory checked through GitHub: nine public repositories, primary language counts Python 6, JavaScript 1, Jupyter Notebook 1, HTML 1. This is not a contribution count or language proficiency measure.
+- [Settings handoff](SETTINGS.md) now records the suggested sidebar values and pin order. Account-owner changes remain manual. Website source and existing research repositories are unchanged by the profile redesign.

@@ -1,6 +1,6 @@
 # Repository settings handoff
 
-These are suggested values, not applied GitHub settings. The connected GitHub actions do not expose edits to repository descriptions, topics, websites or profile pins. Audit on 12 December 2026: eight public repositories, all on main, eight empty topic lists, eight empty homepage fields, six absent descriptions, no repository-wide license detected. Flight Trajectory's existing description incorrectly names ZRH–GVA; the current documented analysis is LHR–FRA.
+These are suggested values, not applied GitHub settings. The connected GitHub actions do not expose edits to repository descriptions, topics, websites or profile pins. Earlier audit on 12 December 2026: eight public portfolio repositories, all on main, eight empty topic lists, eight empty homepage fields, six absent descriptions, no repository-wide license detected. Flight Trajectory's existing description incorrectly names ZRH–GVA; the current documented analysis is LHR–FRA.
 
 In each repository, use the gear next to About on the repository homepage.
 
@@ -20,9 +20,24 @@ In each repository, use the gear next to About on the repository homepage.
 Edit at https://github.com/settings/profile.
 
 - Display name: Zhansaya Kenzhalieva
-- Bio: Junior AI/ML Engineering Candidate | Python · PyTorch · MLOps | KBTU × Sejong University
-- Website: https://sayenooo.github.io/
+- Bio: AI/ML Engineering | Python · PyTorch · LLMs · RAG · MLOps | KBTU × Sejong University
+- Website: https://sayenooo.github.io/studio/
+- Location: Kazakhstan
+- Social link: https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/
 
-Recommended pin order: HealthCar, HealthCar-IOT, sayenooo.github.io, ActivityMap, flight-trajectory-analysis, gmm-with-em-project.
+## Recommended pinned repositories
+
+On the [profile page](https://github.com/sayenooo), choose Customize your pins and select these six public repositories. Save the selection and reorder the cards if needed.
+
+| Order | Repository |
+| --- | --- |
+| 1 | [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) |
+| 2 | [Research Laboratory / portfolio](https://github.com/sayenooo/sayenooo.github.io) |
+| 3 | [HealthCar IoT](https://github.com/sayenooo/HealthCar-IOT) |
+| 4 | [Flight Trajectory Analysis](https://github.com/sayenooo/flight-trajectory-analysis) |
+| 5 | [GMM with EM](https://github.com/sayenooo/gmm-with-em-project) |
+| 6 | [ActivityMap](https://github.com/sayenooo/ActivityMap) |
+
+The current public inventory includes nine repositories, including cf-agent, which is not part of the selected ML research showcase. No account settings, avatar, pins or repository visibility have been changed by this handoff.
 
 Do not change private repository visibility or select a blanket license without confirming rights to team code and third-party materials.
