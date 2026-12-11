@@ -64,10 +64,10 @@ Information Systems undergraduate at **KBTU** (2024–2028 expected), currently 
 <td width="50%" valign="top">
 <strong>04 · ML Systems</strong><br/>
 <sub>Inference · MLOps · Observability</sub>
-<p>ONNX inference, quality gates, monitoring and local Kubernetes autoscaling.</p>
-<p><strong>1 → 3 → 1 replicas</strong> in a local HPA experiment; no production SLA claim.</p>
+<p>Cloud-deployed ONNX inference API with protected routes, local monitoring and Kubernetes autoscaling.</p>
+<p><strong>6/6 public HTTPS checks</strong> passed on Render; local HPA 1 → 3 → 1 replicas. Cloud prediction parity pending.</p>
 <img alt="ONNX" src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&amp;logo=onnx&amp;logoColor=white"/> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white"/> <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white"/>
-<p><a href="https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md">Case study</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/actions/runs/48858281142">Acceptance run</a></p>
+<p><a href="https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md">Case study</a> · <a href="https://sayenooo-ml-inference-7i58.onrender.com/health">Live health</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/actions/runs/48871544770">HTTPS CI</a></p>
 </td>
 </tr>
 </table>
