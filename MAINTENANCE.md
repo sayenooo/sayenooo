@@ -25,3 +25,10 @@ This dated review covers the eight public portfolio repositories. It is not a se
 - Live endpoints, externally hosted badge images, profile rendering and all external links have not been independently browser-checked.
 
 Use [PROJECTS.md](PROJECTS.md) and [DEMOS.md](DEMOS.md) as the portfolio entry points. This review is a snapshot, not a rolling assertion about future revisions.
+
+## Follow-up verification (12 December 2026)
+
+- [Profile CI](https://github.com/sayenooo/sayenooo/actions/runs/48837471182) passed at `0f69493`: four Markdown files, 11 local links, two SVGs. This does not validate external URLs or browser rendering.
+- [ActivityMap recovery](https://github.com/sayenooo/ActivityMap/blob/main/docs/MAIN_DB_SOURCE_RECOVERY_20261212.md) restored the damaged fresh schema, test fixture and missing review-only SQL. [Run 48838090543](https://github.com/sayenooo/ActivityMap/actions/runs/48838090543) at `f5062e8` passed all three jobs: mobile 4682 passed, zero failed, one Windows-only skip; database 17/17; API passed. This supersedes the earlier failed main CI observation, not the separate v341 demo acceptance or live database status.
+- Retrieved ten target files from the referenced repositories, including the four portfolio routes and six documentation targets. The web retrieval tool could not access the four live portfolio routes or HealthCar endpoint; availability remains unverified, not proven offline.
+- [Repository settings handoff](SETTINGS.md): verified metadata gaps and copy-ready proposed descriptions/topics. No account-level settings were changed.
