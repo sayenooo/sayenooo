@@ -7,6 +7,8 @@
   <a href="mailto:dearsayaaa@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Contact-18324F?style=flat-square"/></a>
 </p>
 
+<h1 align="center">Zhansaya Kenzhalieva</h1>
+
 ## About
 
 Junior AI/ML engineering candidate, studying Information Systems at **KBTU** with academic exchange experience at **Sejong University, Seoul**. My focus is applied ML, retrieval and ranking, and reliable Python systems — from data and evaluation to usable interfaces.
@@ -47,5 +49,7 @@ AI-assisted learning projects with measured results, reproducible protocols and 
 - **Kazakh-British Technical University** — BSc Information Systems (in progress)
 - **Sejong University** — International exchange, Fall 2026
 - **Queen Codes** — Second place
+
+[Maintenance and verification snapshot](MAINTENANCE.md)
 
 <sub>Academic research and AI-assisted learning prototypes, not commercial employment. Metrics are specific to each experiment; see the evidence guide for limitations and contributions.</sub>
