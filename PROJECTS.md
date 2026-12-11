@@ -25,6 +25,9 @@ Start with the [profile](README.md) or [online resume](https://sayenooo.github.i
 
 ## Applied ML labs
 
+[Standalone LLM project export candidates](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/STANDALONE_PROJECTS.md) — source-only packaging; separate repositories and fresh acceptance pending.
+
+
 | Lab | Run and evidence | Limitations |
 | --- | --- | --- |
 | [Document Assistant](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/document-assistant) | [SciFact retrieval](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48807368453) · [Qwen evaluation](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48812428074) | 5,183 docs and 300 queries; negative generation results retained; initial dense/hybrid run cancelled, later [separate retrieval benchmark](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48842163571) completed. |
