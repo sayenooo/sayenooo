@@ -21,6 +21,7 @@ Start with the [profile](README.md) or [online resume](https://sayenooo.github.i
 | [Flight Trajectory Analysis](https://github.com/sayenooo/flight-trajectory-analysis) | Repository README and retained results | 309 accepted flights, 1,121,503 position observations; exploratory clustering. |
 | [GMM with EM](https://github.com/sayenooo/gmm-with-em-project) | Repository README | NumPy EM, 48 reference initializations; not proof of global optimum. |
 | [Chess](https://github.com/sayenooo/chess) | [Configuration CI](https://github.com/sayenooo/chess/actions/runs/48827970819) | Full-stack academic project; configuration check only, not full gameplay acceptance. |
+| [CF-Agent](https://github.com/sayenooo/cf-agent) | [Evaluation report](https://github.com/sayenooo/cf-agent/blob/main/benchmarks/REPORT_V2.md) · [Acceptance](https://github.com/sayenooo/cf-agent/blob/main/docs/ACCEPTANCE.md) | Independent practice and code evaluation; 31 historical tasks, 261 authored inputs; scripted fixture results only, no live model quality study or automatic submissions. |
 
 ## Applied ML labs
 
