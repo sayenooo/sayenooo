@@ -4,7 +4,7 @@ import re
 import xml.etree.ElementTree as ET
 
 root = Path(__file__).resolve().parents[1]
-docs = [root / n for n in ("README.md", "PROJECTS.md", "DEMOS.md", "MAINTENANCE.md")]
+docs = [root / n for n in ("README.md", "PROJECTS.md", "DEMOS.md", "MAINTENANCE.md", "INTERVIEW_PREP.md")]
 links = 0
 for doc in docs:
     content = doc.read_text(encoding="utf-8")

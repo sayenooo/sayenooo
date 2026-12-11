@@ -26,7 +26,7 @@ Information Systems undergraduate at **KBTU**, with international exchange at **
 
 ## Explore more
 
-[Full research and project evidence](PROJECTS.md) · [Technical demos](DEMOS.md) · [Interactive studio](https://sayenooo.github.io/studio/)
+[Full research and project evidence](PROJECTS.md) · [Technical demos](DEMOS.md) · [Interview study guide](INTERVIEW_PREP.md) · [Interactive studio](https://sayenooo.github.io/studio/)
 
 Additional research: recommendation systems, CNN and ViT, transformer/GPT from scratch, distributed CPU training, calibration, explainable AI, geospatial clustering and GMM/EM. All 18 lab protocols and retained positive/negative results are indexed in the [research laboratory](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs).
 

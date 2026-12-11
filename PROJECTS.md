@@ -2,7 +2,7 @@
 
 Start with the [profile](README.md) or [online resume](https://sayenooo.github.io/resume/). All results below describe scoped project-level outcomes; none imply commercial experience or production readiness. AI-assisted development and team contributions are identified in project documentation.
 
-[Technical demo collection and original visual evidence](DEMOS.md)
+[Technical demo collection and original visual evidence](DEMOS.md) · [Interview study guide](INTERVIEW_PREP.md)
 
 ## Review in five minutes
 
@@ -17,7 +17,7 @@ Start with the [profile](README.md) or [online resume](https://sayenooo.github.i
 | --- | --- | --- |
 | [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | [RC4 academic submission index](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_RC4_SUBMISSION_INDEX_20261212.md) | Ten research tasks, independent physical-EV and full G5/G6 acceptance remain open; public web candidate is separate. |
 | [HealthCar IoT](https://github.com/sayenooo/HealthCar-IOT) | [Course report](https://github.com/sayenooo/HealthCar-IOT/blob/main/semester/FINAL_REPORT.md) | Historical replay and synthetic cockpit separated; deterministic advisory policies, not LLM. |
-| [ActivityMap](https://github.com/sayenooo/ActivityMap) | Repository README and team architecture | Mobile/backend team project; full post-update acceptance pending. |
+| [ActivityMap](https://github.com/sayenooo/ActivityMap) | Repository README and team architecture | Mobile/backend team project; [main recovery CI](https://github.com/sayenooo/ActivityMap/actions/runs/48838090543) passed mobile, API and database jobs. Candidate post-update acceptance remains separate. |
 | [Flight Trajectory Analysis](https://github.com/sayenooo/flight-trajectory-analysis) | Repository README and retained results | 309 accepted flights, 1,121,503 position observations; exploratory clustering. |
 | [GMM with EM](https://github.com/sayenooo/gmm-with-em-project) | Repository README | NumPy EM, 48 reference initializations; not proof of global optimum. |
 | [Chess](https://github.com/sayenooo/chess) | [Configuration CI](https://github.com/sayenooo/chess/actions/runs/48827970819) | Full-stack academic project; configuration check only, not full gameplay acceptance. |
