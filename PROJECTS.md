@@ -2,6 +2,8 @@
 
 Start with the [profile](README.md) or [online resume](https://sayenooo.github.io/resume/). All results below describe scoped project-level outcomes; none imply commercial experience or production readiness. AI-assisted development and team contributions are identified in project documentation.
 
+[Technical demo collection and original visual evidence](DEMOS.md)
+
 ## Review in five minutes
 
 1. [HealthCar live research prototype](https://healthcar-telemetry.onrender.com/) — interface and research workflow.

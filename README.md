@@ -34,7 +34,7 @@ AI-assisted learning projects with measured results, reproducible protocols and 
 | [MLOps](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/mlops) · Docker / FastAPI / registry | **A → B → A** HTTP model rollback verified |
 | [Computer Vision](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/computer-vision) · PyTorch CNN | **88.64% accuracy** vs 83.59% linear baseline on 10,000 test images |
 
-**[Project evidence & reproduction guide →](PROJECTS.md)** · [Interactive portfolio](https://sayenooo.github.io/#labs)
+**[Project evidence & reproduction guide →](PROJECTS.md)** · **[Technical demos & visual evidence →](DEMOS.md)** · [Interactive portfolio](https://sayenooo.github.io/#labs)
 
 ## Technical toolkit
 
