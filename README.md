@@ -15,48 +15,28 @@ Information Systems undergraduate at **KBTU**, with international exchange at **
 
 **[ML/AI Research Laboratory](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs)** — 18 AI-assisted labs with completed primary experiments (not all quality gates passed), source-linked benchmarks, reproducible protocols and retained negative findings.
 
-## Applied ML research & engineering
+## Selected projects
 
-| Area | Project | Evidence |
-| :--- | :--- | :--- |
-| **Predictive maintenance** | [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | Five component domains, ten studies · [Research report](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_FINAL_RESEARCH_REPORT_20261201.md) · [Prototype](https://healthcar-telemetry.onrender.com/) |
-| **Retrieval / RAG** | [Document Assistant](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/document-assistant) | SciFact hybrid nDCG@10 **0.6837** vs BM25 0.6641; cross-encoder did not improve hybrid · [Evaluation](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48842163571) |
-| **Recommendation** | [MovieLens ranking](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/recommendation-system) | **93.23% Hit@10** on 192 eligible cold-start users with three seeds · [Benchmark](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48816040975) |
-| **Deep learning / CV** | [PyTorch CNN](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/computer-vision) | **88.64%** vs 83.59% linear accuracy · [Robustness](DEMOS.md) |
-| **ML systems** | [End-to-end MLOps](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/mlops) | Container inference and verified A → B → A rollback · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48818171433) |
-| **Transformer architecture** | [Causal decoder from scratch](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/transformer-from-scratch) | **100%** on 2,048 synthetic held-out recall contexts; frequency baseline 12.06% · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48839298029). |
-| **Language modeling** | [Tiny GPT](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/tiny-gpt) | 120,576 parameters; byte perplexity **11.35** vs bigram 12.33 · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48840318809) |
-| **Parameter-efficient tuning** | [SmolLM2 LoRA](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/lora-sentiment) | 1.35% trainable parameters; fresh SST-2 subset accuracy 50.39% base → 86.72% LoRA, TF-IDF 64.84% · [CI](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48847872585); frozen adapter 79.30% on 256 IMDb examples without further training · [external evaluation](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48850526534). |
-| **Statistical ML** | [GMM with EM](https://github.com/sayenooo/gmm-with-em-project) | 48 converged starts · [Reproduction](https://github.com/sayenooo/gmm-with-em-project/actions/runs/48834522386) |
-| **Geospatial ML** | [Flight Trajectory Analysis](https://github.com/sayenooo/flight-trajectory-analysis) | 309 trajectories · [Geometry verification](https://github.com/sayenooo/flight-trajectory-analysis/actions/runs/48834584378) |
-
-## ML systems and architecture studies
-
-| Area | Research evidence |
+| Project | Evidence & engineering focus |
 | --- | --- |
-| [ONNX / INT8](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/inference-optimization) | 74.11% smaller ONNX artifact, 0.14 percentage-point accuracy loss; INT8 did not beat ONNX FP32 latency. |
-| [Distributed training](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/distributed-training) | Two CPU Gloo ranks; max parameter difference 2.38e-7 versus single process; no GPU scaling claim. |
-| [Segmentation and detection](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/vision-localization) | Synthetic scenes: mask IoU 92.13%; strict AP75 only 4.27%. |
-| [ViT / distillation](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/vision-distillation) | ViT 81.58% accuracy, fewer parameters than CNN; v1 distillation failed to improve student; three-seed v2 mean gain +0.356 pp, not consistent. |
+| **[HealthCar — predictive maintenance](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system)** | Five EV component domains, ten research studies. [Academic submission index](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_RC4_SUBMISSION_INDEX_20261212.md) · [research prototype](https://healthcar-telemetry.onrender.com/). Independent physical-EV validation and full acceptance remain open. |
+| **[LLM adaptation — SmolLM2 / LoRA](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/lora-sentiment)** | 86.72% on a fresh 256-example SST-2 subset; frozen adapter 79.30% vs base 50.39% on a separate balanced IMDb subset. [External evaluation](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48850526534). Pretraining overlap and truncation caveats apply. |
+| **[Advanced RAG — retrieval evaluation](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/advanced-rag)** | SciFact hybrid nDCG@10 0.6837 vs BM25 0.6641 across 300 queries; reranking reduced hybrid quality. [Benchmark](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48842163571). Retrieval, not answer-generation quality. |
+| **[End-to-end ML systems](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md)** | ONNX/INT8, FastAPI, Docker, Prometheus/Grafana, staged kind rollout and separate ASGI release policy. Two local 2,304-request benchmarks; 20/20 demonstration batch gates. HPA acceptance pending; no production SLA. |
 
-| [Data-centric AI](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/data-centric-ai) | Five paired draws; 20% artificial label errors reduced mean accuracy by 15.07 pp on digits. |
-| [End-to-end ML systems case study](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md) | Two local 2,304-request benchmarks; Docker, Prometheus/Grafana, staged kind rollout/undo and separate ASGI release gates verified. Batching benefit varies; HPA acceptance pending. |
+## Explore more
 
-[All labs, exact protocols and limitations](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs).
+[Full research and project evidence](PROJECTS.md) · [Technical demos](DEMOS.md) · [Interactive studio](https://sayenooo.github.io/studio/)
 
-## AI systems & software engineering
+Additional research: recommendation systems, CNN and ViT, transformer/GPT from scratch, distributed CPU training, calibration, explainable AI, geospatial clustering and GMM/EM. All 18 lab protocols and retained positive/negative results are indexed in the [research laboratory](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs).
 
-- [HealthCar IoT](https://github.com/sayenooo/HealthCar-IOT) — seven-layer architecture, historical telemetry replay, MQTT, ML inference and deterministic advisory policies.
-- [ActivityMap](https://github.com/sayenooo/ActivityMap) — team software engineering project, mobile client, backend API, database rules; [main recovery CI](https://github.com/sayenooo/ActivityMap/actions/runs/48838090543).
-- [Chess](https://github.com/sayenooo/chess) — additional full-stack academic project.
-
-[Project evidence & reproduction](PROJECTS.md) · [Technical demos](DEMOS.md) · [Interactive portfolio](https://sayenooo.github.io/studio/)
+Team and academic engineering: [HealthCar IoT](https://github.com/sayenooo/HealthCar-IOT) · [ActivityMap](https://github.com/sayenooo/ActivityMap) · [Flight Trajectory Analysis](https://github.com/sayenooo/flight-trajectory-analysis).
 
 ## Technical toolkit
 
-`Python` `SQL` `C++` `Java` `PyTorch` `scikit-learn` `TensorFlow` `NumPy` `pandas` `FastAPI` `PostgreSQL` `Docker` `GitHub Actions`
+`Python` `SQL` `C++` `Java` `PyTorch` `scikit-learn` `TensorFlow` `NumPy` `pandas` `FastAPI` `PostgreSQL` `Docker` `ONNX Runtime` `GitHub Actions`
 
-**Methods:** Classification, forecasting, anomaly detection, clustering, retrieval, recommender evaluation, model serving and validation.
+Research labs also exercise LoRA, retrieval evaluation, Prometheus, Grafana and local Kubernetes. See evidence before interpreting these as professional proficiency.
 
 ## Education & awards
 
