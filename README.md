@@ -5,11 +5,13 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/></a>
-<a href="https://sayenooo.github.io/studio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"/></a>
+<a href="https://sayenooo.github.io/quest/#portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/Digital%20Studio-192B47?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"/></a>
 <a href="mailto:dearsayaaa@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
 </p>
 
 ---
+
+[**Visit my Digital Studio**](https://sayenooo.github.io/quest/#portfolio) · [Play the five-game arcade](https://sayenooo.github.io/quest/)
 
 ## 👩🏻‍💻 About Me
 
@@ -40,7 +42,7 @@ Information Systems undergraduate at **KBTU** (2024–2028 expected), currently 
 <p>EV component health monitoring across five domains and ten research tasks.</p>
 <p><strong>0.602 °C MAE</strong> vs 0.914 °C persistence at +120 s in the thermal study. Independent field validation remains open.</p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=FFD343"/> <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=black"/> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white"/>
-<p><a href="https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system">Repository</a> · <a href="https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_RC4_SUBMISSION_INDEX_20261212.md">Research evidence</a></p>
+<p><a href="https://sayenooo.github.io/quest/#case-healthcar">Interactive evidence</a> · <a href="https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system">Repository</a> · <a href="https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_RC4_SUBMISSION_INDEX_20261212.md">Research evidence</a></p>
 </td>
 <td width="50%" valign="top">
 <strong>02 · LLM Fine-Tuning</strong><br/>
@@ -48,7 +50,7 @@ Information Systems undergraduate at **KBTU** (2024–2028 expected), currently 
 <p>LoRA sentiment classification with separate external evaluation.</p>
 <p><strong>86.72% accuracy</strong> on a 256-example SST-2 subset; 79.30% on 256 IMDb examples using the frozen adapter.</p>
 <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white"/> <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=black"/> <img alt="LoRA" src="https://img.shields.io/badge/LoRA-B45309?style=flat-square&amp;logoColor=white"/>
-<p><a href="https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/lora-sentiment">Source code</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/actions/runs/48850526534">Evaluation</a></p>
+<p><a href="https://sayenooo.github.io/quest/#case-lora">Interactive evidence</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/lora-sentiment">Source code</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/actions/runs/48850526534">Evaluation</a></p>
 </td>
 </tr>
 <tr>
@@ -58,7 +60,7 @@ Information Systems undergraduate at **KBTU** (2024–2028 expected), currently 
 <p>Lexical and dense retrieval with reciprocal rank fusion on SciFact.</p>
 <p><strong>0.6837 nDCG@10</strong> vs 0.6641 BM25 across 300 queries.</p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=FFD343"/> <img alt="Transformers" src="https://img.shields.io/badge/Transformers-B8860B?style=flat-square&amp;logoColor=white"/> <img alt="RAG" src="https://img.shields.io/badge/RAG-087E8B?style=flat-square&amp;logoColor=white"/>
-<p><a href="https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/advanced-rag">Source code</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/actions/runs/48842163571">Benchmark</a></p>
+<p><a href="https://sayenooo.github.io/quest/#case-rag">Interactive evidence</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/advanced-rag">Source code</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/actions/runs/48842163571">Benchmark</a></p>
 </td>
 <td width="50%" valign="top">
 <strong>04 · ML Systems</strong><br/>
@@ -66,7 +68,7 @@ Information Systems undergraduate at **KBTU** (2024–2028 expected), currently 
 <p>Cloud-deployed ONNX inference API with protected routes, local monitoring and Kubernetes autoscaling.</p>
 <p><strong>6/6 public HTTPS checks</strong> passed on Render; local HPA 1 → 3 → 1 replicas. Cloud prediction parity pending.</p>
 <img alt="ONNX" src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&amp;logo=onnx&amp;logoColor=white"/> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white"/> <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white"/>
-<p><a href="https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md">Case study</a> · <a href="https://sayenooo-ml-inference-7i58.onrender.com/health">Live health</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/actions/runs/48871544770">HTTPS CI</a></p>
+<p><a href="https://sayenooo.github.io/quest/#case-ml-systems">Interactive evidence</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md">Case study</a> · <a href="https://sayenooo-ml-inference-7i58.onrender.com/health">Live health</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/actions/runs/48871544770">HTTPS CI</a></p>
 </td>
 </tr>
 </table>
