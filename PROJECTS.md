@@ -1,6 +1,6 @@
 # Engineering portfolio — evidence guide
 
-Start with the [profile](README.md) or [online resume](https://sayenooo.github.io/resume/). All results below describe scoped project-level outcomes; none imply commercial experience or production readiness. AI-assisted development and team contributions are identified in project documentation.
+Start with the [profile](README.md) or [AI Studio](https://sayenooo.github.io/studio/). All results below describe scoped project-level outcomes; none imply commercial experience or production readiness. AI-assisted development and team contributions are identified in project documentation.
 
 [Technical demo collection and original visual evidence](DEMOS.md) · [Interview study guide](INTERVIEW_PREP.md)
 
