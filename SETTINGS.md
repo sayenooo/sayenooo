@@ -8,7 +8,7 @@ In each repository, use the gear next to About on the repository homepage.
 | --- | --- | --- | --- |
 | [sayenooo](https://github.com/sayenooo/sayenooo) | Engineering portfolio: applied machine learning, reliable ML systems and software projects. | machine-learning, portfolio, python | https://sayenooo.github.io/ |
 | [sayenooo.github.io](https://github.com/sayenooo/sayenooo.github.io) | Engineering portfolio with reproducible AI labs, technical case studies and interactive demos. | portfolio, rag, recommender-system, mlops, computer-vision | https://sayenooo.github.io/ |
-| [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | EV health monitoring and predictive maintenance research across five component domains. | predictive-maintenance, electric-vehicles, time-series, anomaly-detection, machine-learning | https://healthcar-telemetry.onrender.com/ |
+| [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | EV predictive maintenance research: 10 A/B studies across five domains; coolant forecast MAE reduced 17.2–34.1%. | predictive-maintenance, electric-vehicles, time-series, anomaly-detection, machine-learning | https://healthcar-iot-cockpit.onrender.com/v3/ |
 | [HealthCar IoT](https://github.com/sayenooo/HealthCar-IOT) | Historical EV telemetry replay, MQTT, ML inference and deterministic maintenance advisories. | iot, mqtt, machine-learning, predictive-maintenance, python | |
 | [ActivityMap](https://github.com/sayenooo/ActivityMap) | Mobile activity discovery and event coordination using React Native, FastAPI and PostgreSQL. | react-native, expo, fastapi, postgresql, supabase | |
 | [Flight Trajectory](https://github.com/sayenooo/flight-trajectory-analysis) | LHR–FRA trajectory clustering using OpenSky observations, spherical Hausdorff distance and HDBSCAN. | aerospace, trajectory-clustering, hdbscan, geospatial, machine-learning | |
@@ -20,8 +20,8 @@ In each repository, use the gear next to About on the repository homepage.
 Edit at https://github.com/settings/profile.
 
 - Display name: Zhansaya Kenzhalieva
-- Bio: AI/ML Engineering | Python · PyTorch · LLMs · RAG · MLOps | KBTU × Sejong University
-- Website: https://sayenooo.github.io/studio/
+- Bio: Junior AI / ML Engineer | ML Intern — Acredit | Applied ML · LLM · MLOps | KBTU × Sejong
+- Website: https://sayenooo.github.io/
 - Location: Kazakhstan
 - Social link: https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/
 

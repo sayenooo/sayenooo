@@ -1,6 +1,6 @@
 # Contribution and reproducibility guide
 
-This portfolio contains academic and team engineering work, including projects developed using AI tools. Repository ownership, commit history and successful CI runs are evidence of project activity, not proof that every line was independently written or that a candidate can independently reproduce every result.
+This guide covers academic and team engineering projects, separate from my professional ML Engineer Intern experience at Acredit (Jun–Dec 2026) described in the CV. It records contribution boundaries and development methods, including the use of AI tools. Repository ownership, commit history and successful CI runs are evidence of project activity, not proof that every line was independently written or that a candidate can independently reproduce every result.
 
 ## Evidence and attribution
 

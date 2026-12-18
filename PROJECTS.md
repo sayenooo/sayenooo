@@ -1,6 +1,6 @@
 # Engineering portfolio — evidence guide
 
-Start with the [profile](README.md) or [AI Studio](https://sayenooo.github.io/studio/). All results below describe scoped project-level outcomes; none imply commercial experience or production readiness. Use of AI tools in development and team contributions are identified in project documentation.
+Start with the [profile](README.md) or [AI Studio](https://sayenooo.github.io/studio/). The projects below are academic research and engineering work, distinct from the professional experience listed in my CV: ML Engineer Intern — Acredit (Jun–Dec 2026), credit risk modeling (PD, LGD, EAD), feature engineering and model validation. Project results describe their documented evaluation scope and do not by themselves establish production readiness. Contributions and methodology are documented in the respective projects.
 
 [Technical demo collection and original visual evidence](DEMOS.md) · [Interview study guide](INTERVIEW_PREP.md)
 
