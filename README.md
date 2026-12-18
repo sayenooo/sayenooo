@@ -5,13 +5,13 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/></a>
-<a href="https://sayenooo.github.io/quest/#portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/Digital%20Studio-192B47?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"/></a>
+<a href="https://sayenooo.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-192B47?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"/></a>
 <a href="mailto:dearsayaaa@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
 </p>
 
 ---
 
-[**Visit my Digital Studio**](https://sayenooo.github.io/quest/#portfolio) · [Play the five-game arcade](https://sayenooo.github.io/quest/)
+[**Visit my Portfolio**](https://sayenooo.github.io/) · [Play the five-game arcade](https://sayenooo.github.io/quest/)
 
 ## 👩🏻‍💻 About Me
 
