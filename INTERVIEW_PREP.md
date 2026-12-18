@@ -4,7 +4,7 @@ Practice guide for the four selected portfolio projects. These are study notes a
 
 ## 1. HealthCar — applied ML and time series
 
-[Exact RC4 research report](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/255e71f1c5a6f496adb387e33d8495c25c266bb7/docs/BDAPP_FINAL_RESEARCH_REPORT_20261201.md) · [Submission evidence](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_RC4_SUBMISSION_INDEX_20261212.md)
+[Public case study](https://sayenooo.github.io/projects/ev-predictive-maintenance/)
 
 **60-second explanation to practice:** HealthCar is a research prototype studying monitoring and prediction for five EV component domains. Source-specific experiments compare estimates and forecasts to references, then normalize outputs into a source-aware contract. For example, 120-second coolant-temperature MAE is 0.602 °C versus persistence 0.914 °C. Several fault-detection and forecasting candidates failed their intended gates. The project validates reproducible execution, not reliable fault diagnosis on unseen physical EVs.
 

@@ -1,12 +1,12 @@
 # Engineering portfolio — evidence guide
 
-Start with the [profile](README.md) or [AI Studio](https://sayenooo.github.io/studio/). The projects below are academic research and engineering work, distinct from the professional experience listed in my CV: ML Engineer Intern — Acredit (Jun–Dec 2026), credit risk modeling (PD, LGD, EAD), feature engineering and model validation. Project results describe their documented evaluation scope and do not by themselves establish production readiness. Contributions and methodology are documented in the respective projects.
+Start with the [profile](README.md) or [AI Studio](https://sayenooo.github.io/studio/). The projects below are academic research and engineering work, distinct from the professional experience listed in my CV: ML Engineer Intern — Acredit (Jun–Dec 2026), credit risk modeling (PD, LGD, EAD), feature engineering and model validation. Project results describe their documented evaluation scope and do not by themselves establish production readiness. Contributions and methodology are documented in the respective projects. HealthCar's current public repository contains the demo overview only; full research materials are not distributed there.
 
 [Technical demo collection and original visual evidence](DEMOS.md) · [Interview study guide](INTERVIEW_PREP.md)
 
 ## Review in five minutes
 
-1. [HealthCar submission index](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_RC4_SUBMISSION_INDEX_20261212.md) — academic research evidence, open acceptance gates.
+1. [Public case study](https://sayenooo.github.io/projects/ev-predictive-maintenance/) — academic research evidence, open acceptance gates.
 2. [LoRA external evaluation](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48850526534) — frozen adapter tested on a separate IMDb subset.
 3. [Advanced RAG benchmark](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48842163571) — lexical, dense, hybrid and reranked retrieval.
 4. [ML systems case study](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md) — model serving, observability and release experiments.
@@ -15,7 +15,7 @@ Start with the [profile](README.md) or [AI Studio](https://sayenooo.github.io/st
 
 | Project | Reproduction / documentation | Scope and limits |
 | --- | --- | --- |
-| [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | [RC4 academic submission index](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_RC4_SUBMISSION_INDEX_20261212.md) | Ten research tasks, independent physical-EV and full G5/G6 acceptance remain open; public web candidate is separate. |
+| [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | [Public case study](https://sayenooo.github.io/projects/ev-predictive-maintenance/) | Ten research tasks, independent physical-EV and full G5/G6 acceptance remain open; public web candidate is separate. |
 | [HealthCar IoT](https://github.com/sayenooo/HealthCar-IOT) | [Course report](https://github.com/sayenooo/HealthCar-IOT/blob/main/semester/FINAL_REPORT.md) | Historical replay and synthetic cockpit separated; deterministic advisory policies, not LLM. |
 | [ActivityMap](https://github.com/sayenooo/ActivityMap) | Repository README and team architecture | Mobile/backend team project; [main recovery CI](https://github.com/sayenooo/ActivityMap/actions/runs/48838090543) passed mobile, API and database jobs. Candidate post-update acceptance remains separate. |
 | [Flight Trajectory Analysis](https://github.com/sayenooo/flight-trajectory-analysis) | Repository README and retained results | 309 accepted flights, 1,121,503 position observations; exploratory clustering. |
@@ -41,7 +41,7 @@ Follow each lab README for local commands, dependencies and dataset terms. Model
 
 | Area | Project | Evidence |
 | :--- | :--- | :--- |
-| **Predictive maintenance** | [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | Five component domains, ten studies · [Research report](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_FINAL_RESEARCH_REPORT_20261201.md) · [Cockpit V3 — public demo](https://healthcar-iot-cockpit.onrender.com/v3/) |
+| **Predictive maintenance** | [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | Five component domains, ten studies · [Public case study](https://sayenooo.github.io/projects/ev-predictive-maintenance/) · [Cockpit V3 — public demo](https://healthcar-iot-cockpit.onrender.com/v3/) |
 | **Retrieval / RAG** | [Advanced RAG](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/advanced-rag) | SciFact hybrid nDCG@10 **0.6837** vs BM25 0.6641; cross-encoder did not improve hybrid · [Evaluation](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48842163571) |
 | **Recommendation** | [MovieLens ranking](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/recommendation-system) | **93.23% Hit@10** on 192 eligible cold-start users with three seeds · [Benchmark](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48816040975) |
 | **Deep learning / CV** | [PyTorch CNN](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/computer-vision) | **88.64%** vs 83.59% linear accuracy · [Robustness](DEMOS.md) |

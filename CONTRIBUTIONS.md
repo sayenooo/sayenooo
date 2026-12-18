@@ -6,7 +6,7 @@ This guide covers academic and team engineering projects, separate from my profe
 
 | Project | Supported scope | Evidence | Personal attribution boundary |
 | --- | --- | --- | --- |
-| HealthCar | Academic research prototype, five domains and ten research tasks | [Submission index](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_RC4_SUBMISSION_INDEX_20261212.md) | Research results belong to the project; independent coding and experiment ownership should be confirmed before interviewing. |
+| HealthCar | Academic research prototype, five domains and ten research tasks | [Public case study](https://sayenooo.github.io/projects/ev-predictive-maintenance/) | Research results belong to the project; independent coding and experiment ownership should be confirmed before interviewing. |
 | HealthCar IoT | Academic prototype and student-reported manual Windows MQTT rehearsal | [Manual run evidence](https://github.com/sayenooo/HealthCar-IOT/blob/main/iot/DEFENSE_ACCEPTANCE_2026-12-07.md) | Eight recorded checks matched; student-reported evidence, not independent reproduction. Synthetic UI and historical replay are distinct. |
 | Flight Trajectory | University team research, exploratory clustering | [AI disclosure](https://github.com/sayenooo/flight-trajectory-analysis/blob/main/docs/AI_DISCLOSURE.md) · [README](https://github.com/sayenooo/flight-trajectory-analysis) | Teammate downsampling and QC retained separately; individual contribution allocation requires team confirmation. |
 | ActivityMap | University team software engineering | [README and acceptance evidence](https://github.com/sayenooo/ActivityMap) | Team-level results; individual module ownership not inferred from repository ownership. |

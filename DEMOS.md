@@ -2,7 +2,7 @@
 
 [Profile](README.md) · [Project evidence](PROJECTS.md) · [Portfolio showcase](https://sayenooo.github.io/showcase/)
 
-This gallery distinguishes a usable application, recorded presentation media, retained scientific figures and plots derived from measured receipts. It does not present mockups as working software. Links to original research assets use fixed commits when available. No new raw data or videos are copied.
+HealthCar's current public repository is an overview; historical evidence links may no longer be publicly accessible. This gallery distinguishes a usable application, recorded presentation media, retained scientific figures and plots derived from measured receipts. It does not present mockups as working software. Links to original research assets use fixed commits when available. No new raw data or videos are copied.
 
 ## Interactive demonstrations
 
@@ -22,7 +22,7 @@ Live endpoints are links, not a new availability check.
 
 | Project | Evidence | What it establishes |
 | --- | --- | --- |
-| HealthCar | [Public research workspace](https://healthcar-telemetry.onrender.com/) · [Public HTTP receipt](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/reports/defense_public_recheck_20261212.md) · [Browser artifact](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/actions/runs/48821017235/artifacts/16543135978) | 13/13 public HTTP routes passed in the recorded recheck; the browser artifact is from separate local CI acceptance. |
+| HealthCar | [Public research workspace](https://healthcar-iot-cockpit.onrender.com/v3/) · [Public case study](https://sayenooo.github.io/projects/ev-predictive-maintenance/) · [Browser artifact](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/actions/runs/48821017235/artifacts/16543135978) | 13/13 public HTTP routes passed in the recorded recheck; the browser artifact is from separate local CI acceptance. |
 | HealthCar IoT | [Cockpit screenshot artifact](https://github.com/sayenooo/HealthCar-IOT/actions/runs/47787769006/artifacts/16045651457) · [Browser acceptance run](https://github.com/sayenooo/HealthCar-IOT/actions/runs/47787769006) · [Historical MQTT evidence](https://github.com/sayenooo/HealthCar-IOT/blob/main/iot/DEFENSE_ACCEPTANCE_2026-12-07.md) | Five cockpit screenshots reported by the project README; synthetic cockpit and research library, not run-specific historical replay. The separate manual historical run has student-reported evidence for eight checks. |
 | Recommendation System | [Browser acceptance run](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48816357599) | Recorded local browser acceptance; no retained screenshot artifact listed. |
 | ActivityMap | [Current demo walkthrough](https://github.com/sayenooo/ActivityMap/blob/feat/night-category-ux/docs/DEFENSE_DEMO_V341.md) · [Screenshot inventory](https://github.com/sayenooo/ActivityMap/tree/feat/night-category-ux/docs/screenshots/v341) | Candidate walkthrough only; image files are not confirmed committed. |
