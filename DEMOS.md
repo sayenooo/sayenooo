@@ -8,7 +8,7 @@ This gallery distinguishes a usable application, recorded presentation media, re
 
 | Project | Entry point | Scope |
 | --- | --- | --- |
-| HealthCar | [Public research workspace](https://healthcar-telemetry.onrender.com/) | Previously verified v3.9.0 web candidate; independent physical-EV validation remains open. |
+| HealthCar | [Cockpit V3 — current public demo](https://healthcar-iot-cockpit.onrender.com/v3/) | Simulated telemetry; independent physical-EV validation remains open. |
 | Document Assistant | [Browser demo](https://sayenooo.github.io/labs/document-assistant/) | Lexical BM25 retrieval and evidence prompts; local LLM generation is separate. |
 | Recommendation System | [Local launch instructions](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/recommendation-system) | Offline MovieLens ranking and local UI; not a hosted API. |
 | MLOps | [Local API and Docker setup](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/mlops) | Verified model lifecycle and container acceptance. |
