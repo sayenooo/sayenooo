@@ -41,7 +41,7 @@ Follow each lab README for local commands, dependencies and dataset terms. Model
 
 | Area | Project | Evidence |
 | :--- | :--- | :--- |
-| **Predictive maintenance** | [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | Five component domains, ten studies · [Research report](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_FINAL_RESEARCH_REPORT_20261201.md) · [Prototype](https://healthcar-telemetry.onrender.com/) |
+| **Predictive maintenance** | [HealthCar](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system) | Five component domains, ten studies · [Research report](https://github.com/sayenooo/ev-health-monitoring-and-predictive-maintenance-system/blob/main/docs/BDAPP_FINAL_RESEARCH_REPORT_20261201.md) · [Cockpit V3 — public demo](https://healthcar-iot-cockpit.onrender.com/v3/) |
 | **Retrieval / RAG** | [Advanced RAG](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/advanced-rag) | SciFact hybrid nDCG@10 **0.6837** vs BM25 0.6641; cross-encoder did not improve hybrid · [Evaluation](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48842163571) |
 | **Recommendation** | [MovieLens ranking](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/recommendation-system) | **93.23% Hit@10** on 192 eligible cold-start users with three seeds · [Benchmark](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48816040975) |
 | **Deep learning / CV** | [PyTorch CNN](https://github.com/sayenooo/sayenooo.github.io/tree/main/labs/computer-vision) | **88.64%** vs 83.59% linear accuracy · [Robustness](DEMOS.md) |
