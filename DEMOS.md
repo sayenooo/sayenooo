@@ -65,4 +65,4 @@ Chart derived directly from the [retained robustness receipt](https://github.com
 - [ActivityMap demo walkthrough](https://github.com/sayenooo/ActivityMap/blob/feat/night-category-ux/docs/DEFENSE_DEMO_V341.md): team candidate, prior device launch and regression evidence; full post-update acceptance remains pending. No verified current UI screenshot included.
 - [Chess local setup](https://github.com/sayenooo/chess/blob/main/QUICK_START.md) and [configuration CI](https://github.com/sayenooo/chess/actions/runs/48827970819): not full gameplay or production acceptance; no verified UI capture included.
 
-All project-level outcomes retain the academic, team and AI-assisted contribution context.
+All project-level outcomes retain the academic and team contribution context, including the use of AI tools.

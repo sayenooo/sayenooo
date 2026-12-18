@@ -1,6 +1,6 @@
 # ML/AI engineering — interview preparation
 
-Practice guide for the four selected portfolio projects. These are study notes and suggested explanations of AI-assisted project evidence, not a record of independent implementation or demonstrated interview proficiency. Explain only work you can reproduce and defend; distinguish your own contributions from generated code and team work. General theory below is study material, not additional experimental evidence.
+Practice guide for the four selected portfolio projects. These are study notes and suggested explanations of project evidence, not a record of independent implementation or demonstrated interview proficiency. Explain only work you can reproduce and defend; distinguish your own contributions from generated code and team work. General theory below is study material, not additional experimental evidence.
 
 ## 1. HealthCar — applied ML and time series
 

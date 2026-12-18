@@ -2,7 +2,7 @@
 <p align="center"><strong>Junior AI / ML Engineer</strong> · Applied ML · LLM Engineering · ML Systems</p>
 <p align="center">Information Systems undergraduate at KBTU · Academic exchange at Sejong University, Seoul</p>
 <p align="center">
-<a href="https://github.com/sayenooo/sayenooo.github.io/blob/1089300e84f8ae1a605f676b0e5b872130a2051e/resume/Zhansaya_Kenzhalieva_CV.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-1769B4?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white"></a>
+<a href="https://github.com/sayenooo/sayenooo.github.io/blob/0d9b7f5902b31ff83c619abe9323cc25c617e4ee/resume/Zhansaya_Kenzhalieva_CV.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-1769B4?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white"></a>
 <a href="https://sayenooo.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-243B55?style=for-the-badge&amp;logoColor=white"></a>
 <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-243B55?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
 <a href="mailto:dearsayaaa@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-243B55?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
@@ -31,7 +31,7 @@ I am an Information Systems undergraduate focused on practical machine learning,
 | **04 · ML Systems — ONNX & MLOps** | **6/6** public HTTPS/access checks passed on Render; local Kubernetes HPA scaled **1 → 3 → 1** ready replicas. | [Case study](https://github.com/sayenooo/sayenooo.github.io/blob/main/labs/model-serving/CASE_STUDY.md) · [Live health](https://sayenooo-ml-inference-7i58.onrender.com/health) · [HTTPS evidence](https://github.com/sayenooo/sayenooo.github.io/actions/runs/48871544770) |
 | **05 · Flight Trajectory Analysis** | **1.12M trajectory records**, 309 flights; HDBSCAN and spherical Hausdorff distance for trajectory pattern discovery. | [Repository](https://github.com/sayenooo/flight-trajectory-analysis) · [Portfolio case study](https://sayenooo.github.io/projects/flight-trajectory-analysis/) |
 
-<sub>HealthCar and flight analysis are academic/team work; the LLM, retrieval and ML systems labs are AI-assisted experiments. Results are scoped to their documented protocols. HealthCar cockpit uses simulated telemetry; independent physical-EV validation remains open. LLM scores are subset evaluations; retrieval is not answer-generation evaluation; cloud prediction parity remains open for ML Systems. See linked reports for limitations and contributions.</sub>
+<sub>HealthCar and flight analysis are academic/team work; the LLM, retrieval and ML systems labs are research experiments. Results are scoped to their documented protocols. HealthCar cockpit uses simulated telemetry; independent physical-EV validation remains open. LLM scores are subset evaluations; retrieval is not answer-generation evaluation; cloud prediction parity remains open for ML Systems. See linked reports for limitations and contributions.</sub>
 
 ## Research & live demos
 
@@ -75,4 +75,4 @@ Free-hosted demos may take time to start. [All demos and evidence](DEMOS.md) · 
 
 ---
 
-<p align="center"><strong>Let's connect.</strong> <a href="mailto:dearsayaaa@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/">LinkedIn</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/blob/1089300e84f8ae1a605f676b0e5b872130a2051e/resume/Zhansaya_Kenzhalieva_CV.pdf">CV</a> · <a href="https://sayenooo.github.io/">Portfolio</a></p>
+<p align="center"><strong>Let's connect.</strong> <a href="mailto:dearsayaaa@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/">LinkedIn</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/blob/0d9b7f5902b31ff83c619abe9323cc25c617e4ee/resume/Zhansaya_Kenzhalieva_CV.pdf">CV</a> · <a href="https://sayenooo.github.io/">Portfolio</a></p>
