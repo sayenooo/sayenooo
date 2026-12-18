@@ -2,12 +2,12 @@
 <p align="center"><strong>Junior AI / ML Engineer</strong> · Applied ML · LLM Engineering · ML Systems</p>
 <p align="center">Information Systems undergraduate at KBTU · Academic exchange at Sejong University, Seoul</p>
 <p align="center">
-<a href="https://sayenooo.github.io/resume/Zhansaya_Kenzhalieva_CV.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-1769B4?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white"></a>
+<a href="https://github.com/sayenooo/sayenooo.github.io/blob/1089300e84f8ae1a605f676b0e5b872130a2051e/resume/Zhansaya_Kenzhalieva_CV.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-1769B4?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white"></a>
 <a href="https://sayenooo.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-243B55?style=for-the-badge&amp;logoColor=white"></a>
 <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-243B55?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
 <a href="mailto:dearsayaaa@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-243B55?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
-<p align="center"><a href="https://sayenooo.github.io/resume/">Online CV</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/blob/main/resume/Zhansaya_Kenzhalieva_CV.pdf">CV on GitHub</a> · <a href="https://healthcar-iot-cockpit.onrender.com/v3/">HealthCar Demo</a> · <a href="https://sayenooo.github.io/studio/">AI Labs</a></p>
+<p align="center"><a href="https://healthcar-iot-cockpit.onrender.com/v3/">HealthCar Demo</a> · <a href="https://sayenooo.github.io/studio/">AI Labs</a></p>
 
 ---
 
@@ -75,4 +75,4 @@ Free-hosted demos may take time to start. [All demos and evidence](DEMOS.md) · 
 
 ---
 
-<p align="center"><strong>Let's connect.</strong> <a href="mailto:dearsayaaa@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/">LinkedIn</a> · <a href="https://sayenooo.github.io/resume/">CV</a> · <a href="https://sayenooo.github.io/">Portfolio</a></p>
+<p align="center"><strong>Let's connect.</strong> <a href="mailto:dearsayaaa@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/">LinkedIn</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/blob/1089300e84f8ae1a605f676b0e5b872130a2051e/resume/Zhansaya_Kenzhalieva_CV.pdf">CV</a> · <a href="https://sayenooo.github.io/">Portfolio</a></p>
