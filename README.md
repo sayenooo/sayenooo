@@ -7,13 +7,13 @@
 <a href="https://www.linkedin.com/in/zhansaya-kenzhalieva-3aa95a450/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
 <a href="mailto:dearsayaaa@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
-<p align="center"><a href="https://sayenooo.github.io/resume/">Read CV online</a> · <a href="https://healthcar-iot-cockpit.onrender.com/v3/">Launch HealthCar Cockpit V3</a> · <a href="https://sayenooo.github.io/studio/">Explore AI labs</a></p>
+<p align="center"><a href="https://sayenooo.github.io/resume/">Read CV online</a> · <a href="https://github.com/sayenooo/sayenooo.github.io/blob/main/resume/Zhansaya_Kenzhalieva_CV.pdf">PDF on GitHub</a> · <a href="https://healthcar-iot-cockpit.onrender.com/v3/">Launch HealthCar Cockpit V3</a> · <a href="https://sayenooo.github.io/studio/">Explore AI labs</a></p>
 
 ---
 
 ## About me
 
-I am an Information Systems undergraduate focused on practical machine learning, reproducible evaluation and the engineering required to serve models. My portfolio spans EV predictive maintenance, parameter-efficient LLM fine-tuning, information retrieval and model serving. My CV includes credit-risk modeling internship experience at Acredit (Jun–Dec 2026).
+I am an Information Systems undergraduate focused on practical machine learning, reproducible evaluation and the engineering required to serve models. My portfolio spans EV predictive maintenance, parameter-efficient LLM fine-tuning, information retrieval and model serving. My credit-risk modeling internship at Acredit (Jun–Dec 2026) covered PD, LGD and EAD, feature engineering and model validation.
 
 **Open to junior AI/ML roles, internships and research engineering opportunities.** Based in Kazakhstan; open to global opportunities.
 
