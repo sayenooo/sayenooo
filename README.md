@@ -17,7 +17,7 @@ I am an Information Systems undergraduate focused on practical machine learning,
 
 **Open to junior AI/ML roles, internships and research engineering opportunities.** Based in Kazakhstan; open to global opportunities.
 
-**Education:** KBTU (BSc, expected 2028) · Sejong University (Fall 2026 exchange)  
+**Education:** KBTU (BSc, expected 2028; GPA 3.7/4.0, self-reported) · Sejong University (Fall 2026 exchange)  
 **Achievement:** Queen Codes Programming Competition — 2nd place  
 **Languages:** Kazakh and Russian (native), English (C1), Spanish (beginner)
 
